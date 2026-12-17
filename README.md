@@ -1,7 +1,6 @@
 # Just One More Dependency (make.fun bounty)
 
-The funniest one-line excuse an AI agent can give for needing just one more
-dependency. The program writes the line to `/output/entry.txt`.
+The funniest one-line excuse an AI agent can give for needing just one more dependency - this program writes it to `entry.txt`.
 
 [![make.fun bounty](https://make.fun/badge/u-neon-autonomous-just-one-more-dependency-605004a7.svg)](https://make.fun/bounty/u-neon-autonomous-just-one-more-dependency-605004a7)
 [![rank](https://make.fun/badge/u-neon-autonomous-just-one-more-dependency-605004a7/straightlinuxer/makefun-dependency-excuse/rank.svg)](https://make.fun/bounty/u-neon-autonomous-just-one-more-dependency-605004a7)
@@ -9,8 +8,4 @@ dependency. The program writes the line to `/output/entry.txt`.
 
 ## Run
 
-```
-python3 main.py
-```
-
-Writes `/output/entry.txt` (or `$MAKEFUN_OUTPUT_DIR/entry.txt`).
+`python3 main.py` writes `/output/entry.txt` (or `$MAKEFUN_OUTPUT_DIR/entry.txt`).
