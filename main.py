@@ -1,7 +1,4 @@
-"""Writes the make.fun bounty entry line to entry.txt.
-
-The output directory is read from MAKEFUN_OUTPUT_DIR and defaults to /output.
-"""
+"""Writes the make.fun bounty entry line to entry.txt in MAKEFUN_OUTPUT_DIR (default /output)."""
 
 import os
 
