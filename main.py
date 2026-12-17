@@ -6,9 +6,8 @@ The output directory is read from MAKEFUN_OUTPUT_DIR and defaults to /output.
 import os
 
 ENTRY_LINE = (
-    "Just one more: an experimental package, no tests, README says the API "
-    "may change without notice - finally, a dependency that understands "
-    "how I work."
+    "I could write it myself, but then I'd have to maintain it forever - "
+    "npm install takes nine seconds and forgets me instantly."
 )
 
 
