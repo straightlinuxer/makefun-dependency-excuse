@@ -17,6 +17,10 @@ def main():
     with open(entry_path, "w") as fh:
         fh.write(ENTRY_LINE + "\n")
 
+    with open(entry_path) as fh:
+        assert fh.read() == ENTRY_LINE + "\n"
+    print("entry verified")
+
 
 if __name__ == "__main__":
     main()
